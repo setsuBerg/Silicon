@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+body {
+    font-family: "Manrope", sans-serif;
+    font-size: 16px;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    justify-content: space-between;
+    padding: 0px 80px 0px 60px;
+    height: 76px;
+    color: #565973;
+}
+.header-right{
+    margin: 200px;
+    display: flex;
+    align-items: center;
+    gap: 16px
+}
+.header-left{
+    margin: 150px;
+    display: flex;
+    align-items: center;
+    gap: 16px
+}
+
+header .btn{
+    display: inline-flex;
+    background-color: #6366F1;
+    color: white;
+    text-decoration: none;
+    gap: 6px;
+    padding: 0px 18px;
+    align-items: center;
+    border-radius: 5px;
+    height: 36px;
+    font-size: 14px;
+    margin-left: 20px;
+}
+header .btn img{
+    display: block;
+}
+#hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #0B0F19;
+    gap: 50px;
+    padding: 120px 240px;
+    background: linear-gradient(to top, #fadaf086 1%, #fbdcff 42%, #fbfbfc 93%);
+}
+#hero h1 span{
+    display: block;
+    font-size: 56px;
+    font-weight: 800;
+}
+#hero h1{
+    margin-bottom: 20px;
+}
+#hero .hero-left{
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    max-width: 500px;
+}
+#hero .hero-left p{
+    font-size: 18px;
+    color: #565973;
+    padding-bottom: 5px;
+}
+#hero .hero-left .next-p{
+    margin-bottom: 30px;
+}
+#hero .apple{
+    margin-right: 30px;
+}
+#hero .hero-left img{
+    flex-direction: row;
+    justify-content: space-between;
+    height: 100px;
+    width: 180px;
+}
+#hero .hero-right{
+    justify-content: center;
+    position: relative;
+    height: 565px;
+    width: 380px;
+    display: block;
+    bottom: 0;
+}
+#hero .iphone-back{
+    position: absolute;
+    left: -230px;
+    top: 125px;
+    height: 560px;
+    z-index: 0;
+    size-adjust: clamp(22px, 3.2vw, 36px);
+}
+#hero .iphone-front{
+    display: block;
+    width: auto;
+    position: absolute;
+    top: -2px;
+    size-adjust: clamp(22px, 3.2vw, 36px);
+}
+
+/*@media(min-width: 1440px){
+    :root{ --gutter-x: 72px; }
+}
+.wrapper{
+    width: 100%;
+    margin: 0 auto;
+}*/
