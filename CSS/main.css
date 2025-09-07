@@ -60,7 +60,7 @@ header .btn img{
     color: #0B0F19;
     gap: 50px;
     padding: 120px 240px;
-    background: linear-gradient(to top, #fadaf086 1%, #fbdcff 42%, #fbfbfc 93%);
+    background: linear-gradient(to top, #fadaf086 1%, #fbecfc 42%, #fbfbfc 93%);
 }
 #hero h1 span{
     display: block;
@@ -116,7 +116,75 @@ header .btn img{
     top: -2px;
     size-adjust: clamp(22px, 3.2vw, 36px);
 }
+#brands{
+    display: flex;
+    justify-content: center;
+    margin: 100px 250px 100px;
+}
+#brands .brands-box{
+    display: flex;
+}
+#brands .box1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #B4B7C9;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    margin: 20px;
+}
+#brands .box2{
+    display: flex;
+    border: 1px solid #B4B7C9;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    margin: 20px;
 
+}
+#brands .box3{
+    display: flex;
+    border: 1px solid #B4B7C9;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    margin: 20px;
+}
+#brands .box4{
+    display: flex;
+    border: 1px solid #B4B7C9;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    margin: 20px;
+}
+#brands .box5{
+    display: flex;
+    border: 1px solid #B4B7C9;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    margin: 20px;
+}
+#brands .box6{
+    display: flex;
+    border: 1px solid #B4B7C9;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    margin: 20px;
+}
 /*@media(min-width: 1440px){
     :root{ --gutter-x: 72px; }
 }
