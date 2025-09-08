@@ -7,7 +7,7 @@
 }
 
 a{
-    color: black;
+    color: #0B0F19;
     text-decoration: none;
 }
 body {
@@ -128,7 +128,7 @@ header .btn img{
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid #B4B7C9;
+    border: 1px solid #E2E5F1;
     height: 100px;
     width: 200px;
     border-radius: 10px;
@@ -136,7 +136,7 @@ header .btn img{
 }
 #brands .box2{
     display: flex;
-    border: 1px solid #B4B7C9;
+    border: 1px solid #E2E5F1;
     align-items: center;
     justify-content: center;
     height: 100px;
@@ -147,7 +147,7 @@ header .btn img{
 }
 #brands .box3{
     display: flex;
-    border: 1px solid #B4B7C9;
+    border: 1px solid #E2E5F1;
     align-items: center;
     justify-content: center;
     height: 100px;
@@ -157,7 +157,7 @@ header .btn img{
 }
 #brands .box4{
     display: flex;
-    border: 1px solid #B4B7C9;
+    border: 1px solid #E2E5F1;
     align-items: center;
     justify-content: center;
     height: 100px;
@@ -167,7 +167,7 @@ header .btn img{
 }
 #brands .box5{
     display: flex;
-    border: 1px solid #B4B7C9;
+    border: 1px solid #E2E5F1;
     align-items: center;
     justify-content: center;
     height: 100px;
@@ -177,7 +177,7 @@ header .btn img{
 }
 #brands .box6{
     display: flex;
-    border: 1px solid #B4B7C9;
+    border: 1px solid #E2E5F1;
     align-items: center;
     justify-content: center;
     height: 100px;
@@ -185,6 +185,70 @@ header .btn img{
     border-radius: 10px;
     margin: 20px;
 }
+#features{
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 20px;
+}
+#features .features-left{
+    display: grid;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    min-height: 520px;
+    padding-bottom: 60px;
+}
+#features .mobile{
+    position: static;
+    z-index: 0;
+    display: block;
+}
+#features .card{
+    position: absolute;
+    top: 10px;
+    margin: 78px;
+    padding-left: 220px;
+    z-index: 1;
+}
+#features .features-right h2{
+    font-size: 40px;
+    font-weight: 800;
+}
+#features .first{
+    color: #9397AD;
+    font-size: 18px;
+    margin-top: 15px;
+}
+#features .seconde{
+    color: #9397AD;
+    font-size: 18px;
+    margin: 7px 0 30px 0;
+}
+ul{
+    list-style: none;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 20px;
+}
+li{
+    display: flex;
+}
+#features h3{
+    margin: 10px 0px 5px 0px;
+    color: #0B0F19;
+    font-size: 20px;
+}
+#features .text{
+    margin: 30px 10px 5px 20px;
+    color: #565973;
+    font-size: 16px;
+    padding: 2px;
+}
+
+li img{
+    margin: 0px 5px 10px 0px;
+}
+
 /*@media(min-width: 1440px){
     :root{ --gutter-x: 72px; }
 }
