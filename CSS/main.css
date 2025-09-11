@@ -13,9 +13,6 @@
 
     --color-btn-hover-background: #3e2664;
 }
-html{
-
-}
 a{
     color: #0B0F19;
     text-decoration: none;
@@ -40,62 +37,53 @@ body {
 h1, h2, h3, h4, h5{
     color: var(--color-heading-text);
 }
-@media (width <= 768px){
-    .btn-signin-text,
-    .darkmode{
-        display: inline;
-    }
-}
 
 header{
     margin-top: 15px;
     color: #565973;
     padding: 1rem 0;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 76px;
+}
+header .header-left{
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+header .header-right{
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
 
+header .btn{
+    display: flex; justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    background-color: #6366F1;
+    color: white;
+    text-decoration: none;
+    gap: 10px;
+    padding: 10px 18px;
+    border-radius: 4px;
+    height: 36px;
+    font-size: 14px;
+    margin-left: 8px;
+    transition: background 0.15s ease-in-out;
+}
 
-     .container{
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        height: 76px;
-    }
-    .header-left{
-        margin: 0px;
-        display: flex;
-        align-items: center;
-        gap: 24px;
-    }
-    .header-right{
-        margin: 5px;
-        display: flex;
-        align-items: center;
-        gap: 16px;
-    }
+header .btn:hover{
+    background-color: var(--color-btn-hover-background);
+}
 
-    .btn{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        min-height: 40px;
-        background-color: #6366F1;
-        color: white;
-        text-decoration: none;
-        gap: 10px;
-        padding: 10px 18px;
-        border-radius: 4px;
-        height: 36px;
-        font-size: 14px;
-        margin-left: 8px;
-        transition: background 0.15s ease-in-out;
-
-        &:hover{
-            background-color: var(--color-btn-hover-background);
-
-        }
-    }
-    .btn img{
-        display: block;
-    }
+header .btn img{
+    display: block;
 }
 
 #hero{
@@ -302,7 +290,7 @@ li img{
     margin: 8px 6px 20px 0px;
 }
 
-#how-does-it-work{
+#how-does-it-work{  /*kolla bilederna senare*/
     display: flex;
     justify-content: center;
     align-items: center;
@@ -332,23 +320,97 @@ li img{
 #how-does-it-work .text-bottom{
     margin-bottom: 80px;
 }
-/*
+
 #subscribe {
-
-    .subscribe-form{
-
-    }
-    input {
-        font-size: 1rem;
-        padding:  8px;
-        border: 1px solid #666666;
-
-        &::placeholder {
-            color: #B4B7C9;
-        }
-    }
+    background-color: #F3F6FF;
+    border-radius: 10px;
+    margin: 100px 300px 0 300px;
+    padding: 0;
 }
 
+#subscribe .container{
+    height: 100%;
+}
+#subscribe .subscribe-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 100px;
+    min-height: 222px;
+    padding: 0 34px;
+    font-size: 16px;
+}
+
+#subscribe .subscribe-left{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: var(--color-heading-text);
+    font-size: 22px;  /*egentligen 24px*/
+    flex: 1 1 auto;
+}
+#subscribe .subscribe-left img{
+    margin-left: 30px;
+}
+#subscribe .subscribe-form{
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+}
+#subscribe .subscribe-form .input-group{
+    position: relative;
+    display: flex;
+}
+#subscribe .subscribe-form input{
+    font-size: 16px;
+    border: 1px solid #666666;
+    border-right: 0;
+    border-radius: 10px 0 0 10px;
+    height: 60px;
+    padding: 0 10px 0 36px;
+    background: #fff;
+    width: 340px;
+    z-index: 1;
+    border-color: #D4D7E5;
+}
+#subscribe .subscribe-form input::placeholder {
+    color: #B4B7C9;
+}
+#subscribe .subscribe-form .input-group > .input-icon{
+    position: absolute;
+    top: 36%;
+    left: 10px;
+    z-index: 2;
+}
+#subscribe .subscribe-form .btn{
+    padding: 20px 40px;
+    margin-right: 30px;
+    height: 60px;
+    border-radius: 0 10px 10px 0;
+    background-color: #6366F1;
+    color: white;
+    border: 1px solid #6366F1;
+    margin-left: 0;
+    white-space: nowrap;
+    font-size: 16px;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    width: 100%;
+    font-size: 14px;
+    color: var(--color-body-text);
+    background-color: #ffffff;
+}
+/*
+@media (width <= 768px){
+    .btn-signin-text,
+    .darkmode{
+        display: inline;
+    }
+}
 
 .container{
     padding: 0 1rem;
