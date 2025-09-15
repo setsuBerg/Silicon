@@ -89,13 +89,17 @@ header .btn img{
 #hero{
     color: var(--color-heading-text);
     padding: 120px 0px;
-    background: linear-gradient(to top, #fadaf086 0%, #f4e9f5 42%, #fbfbfc 83%);
+    background: #FFFFFF;
+    background: linear-gradient(178deg,rgba(255, 255, 255, 0.05) 0%, rgba(218, 70, 239, 0.05) 42%, rgba(99, 102, 241, 0.07) 83%);
+    
+    @media (width >= 768px) {
+        flex-direction: row;
+    }
 }
 #hero .container{
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 50px;
+    align-items: flex-start;
 }
 #hero h1 span{
     display: block;
@@ -105,10 +109,14 @@ header .btn img{
 #hero h1{
     margin-bottom: 10px;
 }
+#hero .h1-first{
+    display: block;
+    line-height: 1.1;
+}
 #hero .hero-left{
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 5px;
     justify-content: center;
     max-width: 500px;
 }
@@ -290,7 +298,7 @@ li img{
     margin: 8px 6px 20px 0px;
 }
 
-#how-does-it-work{  /*kolla bilederna senare*/
+#how-does-it-work{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -300,17 +308,23 @@ li img{
 #how-does-it-work h2{
     font-size: 40px;
     font-weight: 900;
-    margin: 100px 0 60px 0;
+    margin: 90px 0 60px 0;
 }
 #how-does-it-work img{
-    display: block;
+    display: flex;
     margin-inline: auto;
     max-width: 100%;
     height: auto;
 }
+#how-does-it-work .three-images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+}
 #how-does-it-work h3{
     font-size: 24px;
-    margin: 20px 0 10px 0;
+    margin: 30px 0 10px 0;
 }
 #how-does-it-work p{
     font-size: 14px;
@@ -404,26 +418,3 @@ footer{
     color: var(--color-body-text);
     background-color: #ffffff;
 }
-/*
-@media (width <= 768px){
-    .btn-signin-text,
-    .darkmode{
-        display: inline;
-    }
-}
-
-.container{
-    padding: 0 1rem;
-    margin: 0 auto;
-    width: 100%;
-}
-@media(min-width: 768px){
-    max-width: 720px;
-}
-@media(min-width: 992px){
-    max-width: 960px;
-}
-@media(min-width: 1400px){
-    max-width: 1320px;
-}
-*/
