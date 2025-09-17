@@ -65,7 +65,6 @@ header .header-right{
 header .btn{
     display: flex; justify-content: center;
     align-items: center;
-    min-height: 40px;
     background-color: #6366F1;
     color: white;
     text-decoration: none;
@@ -269,7 +268,7 @@ header .btn img{
     font-size: 18px;
     margin-top: 15px;
 }
-#features .seconde{
+#features .second{
     color: #9397AD;
     font-size: 18px;
     margin: 7px 0 30px 0;
@@ -311,7 +310,7 @@ li img{
     margin: 90px 0 60px 0;
 }
 #how-does-it-work img{
-    display: flex;
+    display: block;
     margin-inline: auto;
     max-width: 100%;
     height: auto;
@@ -360,7 +359,7 @@ li img{
     align-items: center;
     gap: 30px;
     color: var(--color-heading-text);
-    font-size: 22px;  /*egentligen 24px*/
+    font-size: 22px;
     flex: 1 1 auto;
 }
 #subscribe .subscribe-left img{
